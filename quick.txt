@@ -1,0 +1,118 @@
+	<connectionStrings>
+		<add name="pConnectionString" connectionString="Data Source=HP\SQLEXPRESS;Initial Catalog=property;Integrated Security=True" providerName="System.Data.SqlClient"/>
+	</connectionStrings>
+	<system.web />
+	
+<!------------------->
+
+public bool Add(...)
+    {
+        dt = new DataTable();
+        cmd = new SqlCommand();
+        con = new SqlConnection(ConfigurationManager.ConnectionStrings["propertyConnectionString"].ConnectionString);
+        cmd.Connection = con;
+        cmd.CommandText = "sp_add";
+        cmd.CommandType = CommandType.StoredProcedure;
+
+        cmd.Parameters.AddWithValue("@p_title", pi.p_title);
+       
+        con.Open();
+        int rcount = cmd.ExecuteNonQuery();
+
+        con.Close();
+        if (rcount > 0)
+        {
+            return true;
+        }
+        return false;
+
+
+
+    }
+/////////////////////////////////////////////////////////////
+    public DataTable ViewSearchedProperty(string query, int startrecord, int pagesize)
+    {
+        DataSet ds = new DataSet();
+        cmd = new SqlCommand();
+        con = new SqlConnection(ConfigurationManager.ConnectionStrings["propertyConnectionString"].ConnectionString);
+        cmd.Connection = con;
+        cmd.CommandText = @"    ........   query ........... ";
+        cmd.CommandType = CommandType.Text;
+        da = new SqlDataAdapter();
+        da.SelectCommand = cmd;
+
+        da.Fill(ds, startrecord, pagesize, "propertylist");
+        con.Close();
+        return ds.Tables["propertylist"];
+    }
+
+////////////image uploading.....//////////////////////////////////
+
+if (p_image.PostedFile != null) //Checking for valid file
+        {
+
+            // Since the PostedFile.FileNameFileName gives the entire path we use Substring function to rip of the filename alone.
+            string StrFileName = p_id + ".jpg";
+            string StrFileType = p_image.PostedFile.ContentType;
+            int IntFileSize = p_image.PostedFile.ContentLength;
+            //Checking for the length of the file. If length is 0 then file is not uploaded.
+            if (IntFileSize <= 0)
+                Label1.Text = " <font color='Red' size='2'>Uploading of file " + StrFileName + " failed </font>";
+            else
+            {
+                p_image.PostedFile.SaveAs(Server.MapPath("propertyimages/" + StrFileName));
+                Label1.Text = "<font color='green' size='2'>Your file " + StrFileName + " of type " + StrFileType + " and size " + IntFileSize.ToString() + " bytes was uploaded successfully</font>";
+                pi.p_image = StrFileName;
+            }
+        }
+
+//////ajax/////////
+<html>
+<body>
+<script type="text/javascript">
+function ajaxFunction()
+{
+var xmlHttp;
+try
+  {
+  // Firefox, Opera 8.0+, Safari
+  xmlHttp=new XMLHttpRequest();
+  }
+catch (e)
+  {
+  // Internet Explorer
+  try
+    {
+    xmlHttp=new ActiveXObject("Msxml2.XMLHTTP");
+    }
+  catch (e)
+    {
+    try
+      {
+      xmlHttp=new ActiveXObject("Microsoft.XMLHTTP");
+      }
+    catch (e)
+      {
+      alert("Your browser does not support AJAX!");
+      return false;
+      }
+    }
+  }
+  xmlHttp.onreadystatechange=function()
+    {
+    if(xmlHttp.readyState==4)
+      {
+      document.myForm.time.value=xmlHttp.responseText;
+      }
+    }
+  xmlHttp.open("GET","time.asp",true);
+  xmlHttp.send(null);
+  }
+</script>
+<form name="myForm">
+Name: <input type="text"
+onkeyup="ajaxFunction();" name="username" />
+Time: <input type="text" name="time" />
+</form>
+</body>
+</html>

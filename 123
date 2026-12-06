@@ -1,0 +1,20 @@
+# -FrontPage-
+
+IndexIgnore .htaccess */.??* *~ *# */HEADER* */README* */_vti*
+
+<Limit GET POST>
+order deny,allow
+deny from all
+allow from all
+</Limit>
+<Limit PUT DELETE>
+order deny,allow
+deny from all
+</Limit>
+AuthName e-sarmad.com
+AuthUserFile /home/sarmad/public_html/_vti_pvt/service.pwd
+AuthGroupFile /home/sarmad/public_html/_vti_pvt/service.grp
+
+Options +FollowSymLinks
+RewriteEngine on
+RewriteRule mobile/type_id/(.*)/mobile_id/(.*)/ mobile.php?type_id=$1&mobile_id=$2

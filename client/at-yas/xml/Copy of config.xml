@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<site title="@ YAS" description="FASHION DESIGNER" link="mailto:email@e-sarmad.com" align="right" bgImg="img/base.swf" bgType="image">
+<profile title="Profile" bgImg="img/base.swf" bgType="image">
+<section title="Our Profile">
+			<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+			<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+</section>
+</profile>
+
+<hc title="Haute Couture" bgImg="img/base.swf" bgType="image">
+		<gallery title="Evening">
+			<image title="Vestibulum vehicula" description="Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+		</gallery>
+		<gallery title="Wedding">
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+		</gallery>
+		<gallery title="Homme">
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor. sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			</gallery>
+	</hc>
+
+<r2w title="Ready2Wear" bgImg="img/base.swf" bgType="image">
+		<gallery title="Men">
+			<image title="Vestibulum vehicula" description="Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+		</gallery>
+		<gallery title="Women">
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+		</gallery>
+	</r2w>
+
+<batyas title="B@YAS" bgImg="img/base.swf" bgType="image">
+		<gallery title="Men">
+			<image title="Vestibulum vehicula" description="Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+		</gallery>
+		<gallery title="Women">
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+		</gallery>
+	</batyas>
+
+
+<measurement title="Measurement" bgImg="img/base.swf" bgType="image">
+<section title="Shirts">
+			<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+			<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+</section>
+<section title="Trousers">
+			<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+			<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+</section>
+</measurement>
+
+	<hello title="About Us" bgImg="img/base.swf" bgType="image">
+		<section title="Who we are">
+		
+			<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+			<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+			<br/>
+			<h1>0.1 WHO WE ARE</h1>
+			<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+		<br/>
+			<h1>0.2 WHO WE ARE NOT</h1>
+			<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+			<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+			<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+			<br/>
+			<h1>0.1 WHO WE ARE</h1>
+			<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+			<p>END ....................................</p>
+		</section>
+		<section title="The company">
+		<h1>0.2 THE COMPANY</h1>
+			<br/>
+			<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+		</section>
+		<section title="Links related">
+			<p>LINKS ABOUT THE ARTIST:</p>
+			<br/>
+			<li><a href="http://www.demo.com" target="_blank">Dinamic factory</a>  Sed quis diam.</li>
+			<li><a href="http://www.demo.com" target="_blank">demo</a> dolor sit amet.</li>
+			<li><a href="http://www.demo.com" target="_blank">demo</a> Sed quis diam.</li>
+		
+		</section>
+	</hello>
+	<news title="News" bgImg="img/pattern10.gif" bgType="pattern">
+		<section title="Year 2007">
+			<news>
+				<h1><date>20/3/2007</date> Lorem ipsum dolor sit amet, demo adipiscing elit.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/5/2007</date> Lorem ipsum dolor sit amet.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/3/2007</date> Lorem ipsum dolor sit amet, demo adipiscing elit.</h1>
+				<br/>
+				<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+				<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/5/2007</date> Lorem ipsum dolor sit amet.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+		</section>
+		<section title="Year 2006">
+			<news>
+				<h1><date>20/5/2006</date> Lorem ipsum dolor sit amet.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/5/2006</date> Lorem ipsum dolor sit amet, demo adipiscing elit.</h1>
+				<br/>
+				<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+				<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/5/2006</date> Lorem ipsum dolor sit amet.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/5/2006</date> Lorem ipsum dolor sit amet.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/8/2006</date> Lorem ipsum dolor sit amet, demo adipiscing elit.</h1>
+				<br/>
+				<img src='thumbs/r01.jpg' align='right' height='84' width='120' hspace='10px'  vspace='5px'/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor. Proin vestibulum sapien eu risus. Duis vehicula turpis ut ipsum. In suscipit. Integer imperdiet. Praesent a ipsum. Quisque ullamcorper, dolor sit amet tempus blandit, mauris lacus scelerisque elit, non consequat diam mauris non libero. Vestibulum tincidunt erat et risus cursus imperdiet. Morbi vitae sem.</p><br/>
+				<p>Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, eu pretium ante tortor congue augue. Fusce vel augue ut magna cursus laoreet. Etiam velit nunc, gravida et, scelerisque a, ornare vel, ipsum. Aenean luctus facilisis metus. Curabitur sed odio. demo habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi ac urna. Etiam ut augue. Nulla facilisi. demo congue tellus vel diam. Sed demo metus quis neque. Integer tincidunt feugiat dui.</p>
+				<br/><br/>
+			</news>
+			<news>
+				<h1><date>20/8/2006</date> Lorem ipsum dolor sit amet.</h1>
+				<br/>
+				<p>Lorem ipsum dolor sit amet, demo adipiscing elit. <a href="http://www.demo.com" >this is a link</a>. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis ac sem. Donec commodo nibh quis nunc. Aliquam erat volutpat. Suspendisse potenti. demo quis purus. Vivamus sagittis pharetra tortor.</p>
+				<br/><br/>
+			</news>
+		</section>
+	</news>
+	<clients title="Clients" bgImg="img/base.swf" bgType="image">
+		<section title="Industrial">
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+		</section>
+		<section title="Fashion">
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo..com</a></li><br/>
+			<li>Convallis <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+			<li>demo <a href='http://www.demo.com'>http:/www.demo.com</a></li><br/>
+			<li>Smart Associates <a href='http://www.demo.com'>http://www.demo.com</a></li><br/>
+		</section>
+	</clients>
+	<portfolio title="Portfolio" bgImg="img/base.swf" bgType="image">
+		<gallery title="Industrial">
+			<image title="Vestibulum vehicula" description="Nulla in massa. Sed quis diam. Vestibulum vehicula, mauris nec egestas semper, mi ipsum laoreet nisl, lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+		</gallery>
+		<gallery title="Fashion">
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="Seculorum (2005)" img="r02c.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="Altea (2005)" img="r03c.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="Seculorum (2005)" img="r02c.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="Altea (2005)" img="r03c.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="Seculorum (2005)" img="r02c.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="Altea (2005)" img="r03c.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit." img="r01c.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="Seculorum (2005)" img="r02c.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="Altea (2005)" img="r03c.jpg" link="http://www.demo.com"/>
+		</gallery>
+		<gallery title="Publicity">
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor. sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			<image title="Vestibulum vehicula" description="Lorem ipsum dolor sit amet, demo adipiscing elit. Donec massa. Cras ut dolor ac urna imperdiet molestie. demo convallis turpis" img="r01.jpg" link="http://www.demo.com"/>
+			<image title="Nulla in massa" description="" img="r02.jpg" link="http://www.demo.com"/>
+			<image title="Cras ut dolor ac urna imperdiet molestie" description="" img="r03.jpg" link="http://www.demo.com"/>
+			</gallery>
+	</portfolio>
+	<contact title="Contact Us">
+	<address title="Address"><p>Calle barcelona, 20</p>
+		<p>Las Palmas de Gran Canaria,</p>
+		<p>80800 Madrid</p>
+		<p>T. 500 400 3000</p>
+		<p>E-mail: <a href="mailto:contact@demo.com">contact@demo.com</a></p>
+	</address>
+	</contact>
+	<music title="Music">
+		<track title="01 Track 001" link="tracks/track01.mp3"/>
+		<track title="02 Track 002" link="tracks/track02.mp3"/>
+		<track title="03 Track 003" link="tracks/track03.mp3"/>
+		<track title="04 Track 004" link="tracks/track01.mp3"/>
+		<track title="05 Track 005" link="tracks/track02.mp3"/>
+		<track title="06 Track 006" link="tracks/track03.mp3"/>
+		<track title="07 Track 007" link="tracks/track01.mp3"/>
+		<track title="08 Track 008" link="tracks/track02.mp3"/>
+		<track title="09 Track 009" link="tracks/track03.mp3"/>
+	</music>
+</site>

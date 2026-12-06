@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rshw_cattype" value="name:cattype_id;datatype:int,name:cattype_title;datatype:string,name:cattype_status;datatype:int" />
+	<infoitem key="UD_rssw_cattype" value="name:cattype_id;datatype:int,name:cattype_title;datatype:string,name:cattype_status;datatype:int" />
+	<infoitem key="UD_rshw_cat" value="name:cat_id;datatype:int,name:cat_title;datatype:string,name:cat_typeid;datatype:int,name:cat_status;datatype:int" />
+	<infoitem key="UD_rssw_cat" value="name:cat_id;datatype:int,name:cat_title;datatype:string,name:cat_typeid;datatype:int,name:cat_status;datatype:int" />
+	<infoitem key="UD_rs_articles" value="name:cat_id;datatype:int,name:cat_title;datatype:string,name:cat_img;datatype:string,name:cat_status;datatype:int" />
+</info>

@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsarticlelist" value="name:ar_id;datatype:int,name:ar_title;datatype:blob,name:ar_author;datatype:blob,name:ar_detail;datatype:blob,name:ar_about;datatype:blob,name:ar_status;datatype:int,name:ar_catid;datatype:int" />
+	<infoitem key="UD_rsarticlecat" value="name:cat_id;datatype:int,name:cat_title;datatype:blob,name:cat_img;datatype:string,name:cat_status;datatype:int" />
+</info>

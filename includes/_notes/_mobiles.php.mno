@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rsmobiletype" value="name:mtype_id;datatype:int,name:type_image;datatype:string,name:type_title;datatype:string,name:num_mobile;datatype:int" />
+</info>

@@ -1,0 +1,31 @@
+﻿<flash_project name="main" version="1">
+    <project_file path="./main.fla" filetype="fla" profile="" def_file="true" />
+    <project_file path="././com/Interface.as" filetype="as" />
+    <project_file path="././com/oop/loaders/ContentLoader.as" filetype="as" />
+    <project_file path="././com/Background.as" filetype="as" />
+    <project_file path="././com/oop/data/Pattern.as" filetype="as" />
+    <project_file path="././com/oop/core/Watcher.as" filetype="as" />
+    <project_file path="././com/oop/data/XmlDatum.as" filetype="as" />
+    <project_file path="././com/oop/data/Music.as" filetype="as" />
+    <project_file path="././com/oop/core/WatcherC.as" filetype="as" />
+    <project_file path="././com/Display.as" filetype="as" />
+    <project_file path="././com/oop/animation/Slider_mc.as" filetype="as" />
+    <project_file path="././com/Box.as" filetype="as" />
+    <project_file path="././com/oop/animation/Animator.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Linear.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Back.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Bounce.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Circ.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Cubic.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Elastic.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Expo.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Quad.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Quart.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Quint.as" filetype="as" />
+    <project_file path="././com/robertpenner/easing/Sine.as" filetype="as" />
+    <project_file path="././com/oop/managers/IntervalManager.as" filetype="as" />
+    <project_file path="././com/oop/animation/transitions/ColorTransition.as" filetype="as" />
+    <project_file path="././com/oop/animation/transitions/BlurTransition.as" filetype="as" />
+    <project_file path="././com/oop/animation/transitions/ShadowTransition.as" filetype="as" />
+    <project_file path="././com/oop/utils/Scroll.as" filetype="as" />
+</flash_project>

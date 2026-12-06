@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rslinks" value="name:cat_id;datatype:int,name:cat_title;datatype:blob,name:cat_img;datatype:string,name:cat_status;datatype:int" />
+</info>

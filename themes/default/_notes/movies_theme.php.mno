@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rs_cat" value="name:cattype_id;datatype:int,name:cattype_title;datatype:blob,name:cattype_status;datatype:int" />
+	<infoitem key="UD_rs" value="name:cat_id;datatype:int,name:cat_title;datatype:blob,name:cat_typeid;datatype:int,name:cattype_title;datatype:blob" />
+	<infoitem key="UD_rs1" value="name:script_id;datatype:int,name:script_catid;datatype:int,name:script_title;datatype:blob,name:script_detail;datatype:blob,name:script_developmentstatus;datatype:string,name:script_license;datatype:string,name:script_os;datatype:string,name:script_environment;datatype:string,name:script_author;datatype:string,name:script_translation;datatype:string,name:script_downloadlink;datatype:string,name:script_visitlink;datatype:string,name:script_visited;datatype:int,name:script_thumbsup;datatype:int,name:script_thumbsdown;datatype:int" />
+</info>
